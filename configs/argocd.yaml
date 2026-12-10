@@ -2,12 +2,12 @@ name: argocd
 namespace: argocd
 
 gitRepo: https://github.com/rhoades-brown/argo-config.git
-targetRevision: kargo-argocd-prod.01m9fqmxgp65gh2akmvvsamkns.d90b31a
+targetRevision: kargo-argocd-prod.01m9fr77c0tw98g1zvr1rqqdye.2ca82c6
 
 chart:
   repoURL: https://argoproj.github.io/argo-helm
   name: argo-cd
-  version: 10.20.8
+  version: 10.20.9
 
 valuesFile: valuesfiles/argocd.yaml
 manifestsPath: manifests/argocd
