@@ -2,12 +2,12 @@ name: argo-rollouts
 namespace: argo-rollouts
 
 gitRepo: https://github.com/rhoades-brown/argo-config.git
-targetRevision: kargo-argo-rollouts-prod.01m9ma7pe620sb9wq88fa2xpj4.2b4722f
+targetRevision: kargo-argo-rollouts-prod.01m9sqn3g04tz1fpbre334w4z8.0112873
 
 chart:
   repoURL: https://argoproj.github.io/argo-helm
   name: argo-rollouts
-  version: 2.44.0
+  version: 2.44.1
 
 valuesObject:
   dashboard:
