@@ -2,12 +2,12 @@ name: tailscale
 namespace: tailscale
 
 gitRepo: https://github.com/rhoades-brown/argo-config.git
-targetRevision: kargo-tailscale-prod.01m9kqrgwtf612d5zf895s3zh8.91ef227
+targetRevision: kargo-tailscale-prod.01m9w0c1tmw61vt95887fbm2ej.cbf0b19
 
 chart:
   repoURL: https://pkgs.tailscale.com/helmcharts
   name: tailscale-operator
-  version: 1.106.5
+  version: 1.106.6
 
 manifestsPath: manifests/tailscale
 
