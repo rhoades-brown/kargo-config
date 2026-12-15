@@ -2,12 +2,12 @@ name: kargo
 namespace: kargo
 
 gitRepo: https://github.com/rhoades-brown/kargo-config.git
-targetRevision: kargo-kargo-prod.01m8w6m9kamgyqs80fhsvs9hr4.000adc4
+targetRevision: kargo-kargo-prod.01m9xmad9n5kq2j69eew139bhx.fe52167
 
 chart:
   repoURL: oci://ghcr.io/akuity/kargo-charts/kargo
   name: kargo
-  version: 1.12.8
+  version: 1.12.9
 
 valuesFile: valuesfiles/kargo.yaml
 manifestsPath: manifests/kargo
