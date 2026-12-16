@@ -2,7 +2,7 @@ name: paperless-ngx
 namespace: paperless-ngx
 
 gitRepo: https://github.com/rhoades-brown/argo-config.git
-targetRevision: kargo-paperless-ngx-prod.01m9vntewm6gtwdh6dz4srk27r.5fb2547
+targetRevision: kargo-paperless-ngx-prod.01m9z4wp984vfmx0rxsfc7abv4.53c53c2
 
 helmPath: helm/paperless-ngx
 
