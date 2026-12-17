@@ -2,12 +2,12 @@ name: cert-manager
 namespace: cert-manager
 
 gitRepo: https://github.com/rhoades-brown/argo-config.git
-targetRevision: kargo-cert-manager-prod.01m5n8a5zc3737yz2fwcgves9y.eeb446a
+targetRevision: kargo-cert-manager-prod.01ma2az4tadmvnsdyng54fj5gt.c6480b5
 
 chart:
   repoURL: https://charts.jetstack.io
   name: cert-manager
-  version: v1.21.3
+  version: v1.21.4
 
 valuesFile: valuesfiles/cert-manager.yaml
 
