@@ -2,7 +2,7 @@ name: immich
 namespace: immich
 
 gitRepo: https://github.com/rhoades-brown/argo-config.git
-targetRevision: kargo-immich-prod.01ma897t6rr3c0rzb3wpya1qw8.2966d8f
+targetRevision: kargo-immich-prod.01macy3fdz467z3yjwms8s1h9r.121542b
 
 chart:
   repoURL: ghcr.io/immich-app/immich-charts
