@@ -2,7 +2,7 @@ name: omni-tools
 namespace: omni-tools
 
 gitRepo: https://github.com/rhoades-brown/argo-config.git
-targetRevision: kargo-omni-tools-prod.01m991e5wvg20z5gaazjxa32ac.52108c1
+targetRevision: kargo-omni-tools-prod.01may90dnxsj2zbpfakqfr5snz.701fe30
 
 helmPath: helm/omni-tools
 
