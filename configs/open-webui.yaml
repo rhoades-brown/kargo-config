@@ -2,12 +2,12 @@ name: open-webui
 namespace: open-webui
 
 gitRepo: https://github.com/rhoades-brown/argo-config.git
-targetRevision: kargo-open-webui-prod.01ma895z5x482srhfjdcpysymc.318ea3e
+targetRevision: kargo-open-webui-prod.01mb4ydb0b0wxrv3kfgenm34xv.35e3c57
 
 chart:
   repoURL: https://helm.openwebui.com/
   name: open-webui
-  version: 19.3.0
+  version: 20.2.0
 
 valuesFile: valuesfiles/open-webui.yaml
 manifestsPath: manifests/open-webui
