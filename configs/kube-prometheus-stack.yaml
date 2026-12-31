@@ -2,12 +2,12 @@ name: kube-prometheus-stack
 namespace: kube-prometheus-stack
 
 gitRepo: https://github.com/rhoades-brown/argo-config.git
-targetRevision: kargo-kube-prometheus-stack-prod.01mb69pg0ere7qkp97py2btbg7.0de3db5
+targetRevision: kargo-kube-prometheus-stack-prod.01mb6a8v99zyt7dxswj1qcbw6q.9428cf0
 
 chart:
   repoURL: https://prometheus-community.github.io/helm-charts
   name: kube-prometheus-stack
-  version: 97.0.2
+  version: 97.1.0
 
 valuesFile: valuesfiles/kube-prometheus-stack.yaml
 
